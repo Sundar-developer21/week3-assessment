@@ -1,0 +1,24 @@
+{
+  "raw_rows": 46,
+  "clean_rows": 38,
+  "missing_cells_before_cleaning": 5,
+  "missing_by_column_before_cleaning": {
+    "ticket_id": 0,
+    "text": 3,
+    "category": 2
+  },
+  "missing_percent_by_column": {
+    "ticket_id": 0.0,
+    "text": 6.52,
+    "category": 4.35
+  },
+  "duplicate_rows_before_cleaning": 5,
+  "duplicate_rows_removed": 5,
+  "rows_dropped_for_missing_text": 3,
+  "missing_categories_imputed": 2,
+  "category_balance_after_cleaning": {
+    "Billing": 13,
+    "Technical": 13,
+    "Account": 12
+  }
+}

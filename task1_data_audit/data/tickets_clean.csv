@@ -1,0 +1,39 @@
+ticket_id,text,category
+T001,my invoice shows an incorrect charge for the monthly subscription,Billing
+T002,please explain the extra fee on my latest bill,Billing
+T003,i was charged twice for the same order,Billing
+T004,request a refund for the payment made yesterday,Billing
+T005,the subscription renewal amount is higher than expected,Billing
+T006,my credit card payment failed but money was deducted,Billing
+T007,where can i download the tax invoice for my purchase,Billing
+T008,i need to update the billing address on my invoice,Billing
+T009,the discount coupon was not applied to my checkout total,Billing
+T010,please cancel the duplicate transaction and reverse the charge,Billing
+T011,my monthly plan payment is still showing as pending,Billing
+T012,i cannot understand the service tax added to my bill,Billing
+T013,the payment receipt for my purchase is missing,Billing
+T014,the mobile application crashes whenever i open the dashboard,Technical
+T015,website page is loading slowly and then showing a server error,Technical
+T016,i cannot log in because the application displays an error message,Technical
+T017,password reset link is not working on the website,Technical
+T018,the upload button does not respond when i attach a document,Technical
+T019,notifications are not arriving on my phone after the update,Technical
+T020,the screen freezes when i try to submit the support form,Technical
+T021,api request returns status code 500 from the backend server,Technical
+T022,images are not loading on the customer profile screen,Technical
+T023,browser shows a blank page after clicking the settings menu,Technical
+T024,the application keeps logging me out automatically,Technical
+T025,my laptop cannot connect to the company vpn network,Technical
+T026,software installation fails with a missing dependency error,Technical
+T027,please unlock my user account after too many login attempts,Account
+T028,i want to change the email address linked to my profile,Account
+T029,how can i update my registered mobile number,Account
+T030,my employee account is marked inactive by mistake,Account
+T031,please help me reset my account security questions,Account
+T032,i need to change the name displayed in my user profile,Account
+T033,my account access was blocked and i need it restored,Account
+T034,how do i enable two factor authentication for my account,Account
+T035,please delete my old user profile from the system,Account
+T036,i cannot access the account settings page,Account
+T037,my registered email address is no longer available,Account
+T038,i want to update the personal details in my account,Account

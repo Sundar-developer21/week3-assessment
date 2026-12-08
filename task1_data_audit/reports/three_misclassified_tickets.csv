@@ -1,0 +1,4 @@
+Ticket text,Actual,Predicted,Reason
+the discount coupon was not applied to my checkout total,Billing,Technical,"The ticket describes a payment or fee issue, but the small training set and overlapping checkout/fee wording led the model toward Technical."
+please explain the extra fee on my latest bill,Billing,Technical,"The ticket describes a payment or fee issue, but the small training set and overlapping checkout/fee wording led the model toward Technical."
+browser shows a blank page after clicking the settings menu,Technical,Account,"The blank-page symptom is technical, but the settings-menu context overlaps with account/profile language in the small training set."

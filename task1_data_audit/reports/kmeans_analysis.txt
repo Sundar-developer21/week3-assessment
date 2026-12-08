@@ -1,0 +1,4 @@
+Cluster 0 contains 12 Billing tickets, its largest category.
+Cluster 1 contains 7 Account tickets, its largest category.
+Cluster 2 contains 3 Account tickets, its largest category.
+The clusters overlap with the real categories but do not reproduce them perfectly because KMeans groups similar word patterns without labels.

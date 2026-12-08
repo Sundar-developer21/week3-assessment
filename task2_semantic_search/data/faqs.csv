@@ -1,0 +1,13 @@
+faq_id,category,question,answer
+FAQ01,HR,What should I do if I am unable to access my employee account?,Contact the IT helpdesk to verify your employee identity and restore account access.
+FAQ02,HR,How many paid annual leave days are available to employees each year?,Annual leave entitlement is based on the employee grade and the current HR leave policy.
+FAQ03,HR,What are the eligibility conditions for remote working?,Remote working requires manager approval and must follow the company's hybrid-work policy.
+FAQ04,HR,How can I update my home address in the employee records?,Submit an address-change request through the employee self-service portal.
+FAQ05,IT,How can I connect my company laptop to the secure office network?,Choose the corporate Wi-Fi network and sign in using your company credentials.
+FAQ06,IT,Where should I report a laptop that has stopped responding?,Create a support ticket with the IT service desk and include the device asset number.
+FAQ07,IT,What steps should I follow to install an approved application?,Request software installation through the IT service portal; IT will check the licence and security approval.
+FAQ08,IT,How do I enable multi-factor authentication for my work account?,Open the account security settings and follow the multi-factor authentication enrolment steps.
+FAQ09,Payroll,On which date does monthly payroll reach employees' bank accounts?,"Monthly salary is normally credited on the final working day of the month, subject to the payroll calendar."
+FAQ10,Payroll,Where can I download my monthly earnings statement?,Open the payroll section of the employee portal and select the required payslip month.
+FAQ11,Payroll,How can I correct an incorrect deduction shown on my payslip?,Raise a payroll query with the payroll team and attach the payslip and supporting details.
+FAQ12,Payroll,Which bank details should I submit to receive my salary?,"Submit your active bank account number, account holder name, and bank routing details through the secure payroll portal."
